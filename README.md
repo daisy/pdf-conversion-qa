@@ -28,6 +28,15 @@ Conversion services are currently tested against a subset of the criteria in the
 | Alt-text retention | Image alt text from the source PDF is present in the converted document. | [Dog Information](reference-materials/pdf/Dog%20Information.pdf) |
 | Table conversion | All tables are present, well-structured and inserted in a logical place in the converted document. | [Uncovering the New Accessibility Crisis in Scholarly PDFs](reference-materials/pdf/Uncovering%20the%20New%20Accessibility%20Crisis%20in%20Scholarly%20PDFs.pdf) |
 
+## Reference PDF provenance
+
+The reference PDFs are used here for noncommercial testing only. They are not covered by the repository's CC0 licence unless stated below; each keeps its original licence.
+
+- **Dog Information** (`Dog Information.pdf`): created by the DAISY Consortium as a test document. It contains no third-party material and is released under the repository's CC0 1.0 licence. The hyperlinks in it are made up for testing and do not point to real resources.
+- **Biodiversity register** (`Biodiversity register.pdf`): *source and permissions to be confirmed.* The pages carry an NCERT copyright watermark.
+- **Uncovering the New Accessibility Crisis in Scholarly PDFs** (`Uncovering the New Accessibility Crisis in Scholarly PDFs.pdf`): an excerpt (the first 6 of 16 pages) of Anukriti Kumar and Lucy Lu Wang, "Uncovering the New Accessibility Crisis in Scholarly PDFs: Publishing Model and Platform Changes Contribute to Declining Scholarly Document Accessibility in the Last Decade", *ASSETS '24*, ACM, 2024, [doi:10.1145/3663548.3675634](https://doi.org/10.1145/3663548.3675634). © 2024 the authors. Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Changed from the original: only the first 6 pages are included.
+- **Calculus excerpt** (`Calculus excerpt.pdf`): pages 363 to 366 (from section 4.5, The Chain Rule) of *Calculus Volume 3* by OpenStax, available for free at [https://openstax.org/details/books/calculus-volume-3](https://openstax.org/details/books/calculus-volume-3). Licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Changed from the original: only these 4 pages are included. Access for free at openstax.org.
+
 ## Layout
 
 - `framework/draft/index.html`: the Editors' Working Draft (the live source).
@@ -46,4 +55,4 @@ Pushes to `main` deploy the whole repository to GitHub Pages (`.github/workflows
 
 ## Licence
 
-CC0 1.0 Universal. See `LICENSE`.
+CC0 1.0 Universal. See `LICENSE`. This does not apply to the third-party reference PDFs, which keep their own licences (see [Reference PDF provenance](#reference-pdf-provenance)).
